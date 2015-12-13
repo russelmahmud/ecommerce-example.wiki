@@ -2,4 +2,4 @@
 
 * #### [Models](https://github.com/newscred/sso/wiki/Models)
 
-* #### [Full Access](https://github.com/newscred/sso/wiki/API-Full-Access-v1)
+* #### [v1 API](https://github.com/newscred/sso/wiki/API-v1)
