@@ -1,5 +1,5 @@
-* #### [Authentication](https://github.com/newscred/sso/wiki/Authentication-Process)
+* #### [Authentication](https://github.com/russelmahmud/ecommerce-example/wiki/Authentication-Process)
 
-* #### [Models](https://github.com/newscred/sso/wiki/Models)
+* #### [Models](https://github.com/russelmahmud/ecommerce-example/wiki/Models)
 
-* #### [v1 API](https://github.com/newscred/sso/wiki/API-v1)
+* #### [v1 API](https://github.com/russelmahmud/ecommerce-example/wiki/API-v1)
