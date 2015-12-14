@@ -1,6 +1,6 @@
 ### [Auth](#auth)
 
-#### ``` /api/auth ```
+#### ``` /api/auth/ ```
   * **[Login](#login)** (POST)
     * Permission ```Public```
     * Headers
@@ -9,9 +9,10 @@
 
 ### [Customer](https://github.com/russelmahmud/ecommerce-example/wiki/Models#customer)
 
-* #### ``` /api/v1/customers ```
+* #### ``` /api/v1/customers/ ```
   * **[Collection](#customer-collection)** (GET)
     * Permission ```Authenticated User```
+    * Example Request : ```curl -H "Authorization: Basic dGVzdDE6dGVzdDF0ZXN0MQ==" localhost:8000/api/v1/customers/```
     * Example Response :
      ````
      {
@@ -50,12 +51,13 @@
   
  * **[Create](#customer-create)** (POST)
     * Permission ```Public```
-    * Fields:
+    * Fields :
         * username
         * email
         * first_name (optional)
         * last_name (optional)
         * password
+    * Example Request : ```curl -X POST -H "Content-Type: application/json" -d '{"username":"test1","password":"test1test1","email":"test1@example.com"}' localhost:8000/api/v1/customers/```
     * Example Response :
      ````
      status_code : 201
@@ -68,9 +70,10 @@
      }
      ````
 
-* #### ``` /api/v1/customers/:id ```
+* #### ``` /api/v1/customers/:id/ ```
   * **[Read](#customer-read)** (GET)
     * Permission ```Authenticated User```
+    * Example Request : ```curl -H "Authorization: Basic dGVzdDE6dGVzdDF0ZXN0MQ==" localhost:8000/api/v1/customers/11/```
     * Example Response :
      ````
      {
@@ -87,9 +90,10 @@
 
 ### [Product](https://github.com/russelmahmud/ecommerce-example/wiki/Models#product)
 
-* #### ``` /api/v1/products ```
+* #### ``` /api/v1/products/ ```
   * **[Collection](#product-collection)** (GET)
     * Permission ```Public```
+    * Example Request : ``` curl localhost:8000/api/v1/products/ ```
     * Example Response :
      ```
       {
@@ -113,9 +117,10 @@
       }
      ```
 
-* #### ``` /api/v1/products/:id ```
+* #### ``` /api/v1/products/:id/ ```
   * **[Read](#product-read)** (GET)
     * Permission ```Public```
+    * Example Request : ``` curl localhost:8000/api/v1/products/2/ ```
     * Example Response :
      ```
       {
@@ -128,7 +133,7 @@
 
 ### [Cart](https://github.com/russelmahmud/ecommerce-example/wiki/Models#cart)
 
-#### ```/api/v1/cart```
+#### ``` /api/v1/cart/ ```
   * **[Read](#cart-read)** (GET)
     * Permission ```Authenticated User```
     * Example Response :
