@@ -49,6 +49,12 @@
   
  * **[Create](#customer-create)** (POST)
     * Permission ```Public```
+    * Fields:
+        * username
+        * email
+        * first_name (optional)
+        * last_name (optional)
+        * password
     * Example Response :
      ````
      status_code : 201
@@ -95,12 +101,12 @@
                  "id": 1,
                  "name": "iPad",
                  "quantity": 5,
-                 "unit_price": 350.00
+                 "unit_price": "350.00"
             },{
                  "id": 1,
                  "name": "iPad",
                  "quantity": 5,
-                 "unit_price": 350.00
+                 "unit_price": "350.00"
             }
         ]
       }
@@ -112,10 +118,10 @@
     * Example Response :
      ```
       {
-          id: 1,
-          name: "iPad",
-          quantity: 5,
-          unit_price: "350.00"
+          "id": 1,
+          "name": "iPad",
+          "quantity": 5,
+          "unit_price": "350.00"
       }
      ```
 
@@ -123,10 +129,41 @@
 
 #### ```/api/v1/cart```
   * **[Read](#cart-read)** (GET)
-    * Requires permission ```collection:accesskey```
+    * Permission ```Authenticated User```
+    * Example Response :
+    ```
+     {
+        "checked_out": false,
+        "total_price": "1800.00",
+        "items": [
+            {
+                "product": 4,
+                "quantity": 1,
+                "unit_price": "300.00",
+                "total_price": "300.00"
+             },
+            {
+                "product": 2,
+                "quantity": 2,
+                "unit_price": "750.00",
+                "total_price": "1500.00"
+             }
+         ]
+     }
+    ````
   * **[Add](#cart-add)** (POST)
-    * Requires permission ```create:accesskey```
+    * Permission ```Authenticated User```
+    * Fields :
+        * product
+        * quantity (optional)
+  
   * **[Update](#cart-update)** (PUT)
-    * Requires permission ```create:accesskey```
+    * Permission ```Authenticated User```
+     * Fields :
+        * product
+        * quantity (optional)
+  
   * **[Remove](#cart-remove)** (DELETE)
-    * Requires permission ```create:accesskey```
+    * Permission ```Authenticated User```
+    * Body Fields:
+        * product
