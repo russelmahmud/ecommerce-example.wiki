@@ -134,7 +134,7 @@
 ### [Cart](https://github.com/russelmahmud/ecommerce-example/wiki/Models#cart)
 
 #### ``` /api/v1/cart/ ```
-It will work only browser session based authentication.
+It will work only browser based session authentication.
   * **[Read](#cart-read)** (GET)
     * Permission ```Authenticated User```
     * Example Response :
