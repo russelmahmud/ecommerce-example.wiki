@@ -10,8 +10,44 @@
 
 * #### ``` /api/v1/customers ```
   * **[Collection]()** (GET)
-    * Requires permission ```collection:user```
-  * **[Create]()** (POST)
+    * Permission ```Authenticated User```
+    * Example Response :
+     ````
+     {
+         "id": 9,
+         "username": "russel",
+         "first_name": "Russel",
+         "last_name": "Mahmud",
+         "email": "russel@example.com"
+    }
+    ````
+    * Permission ```Staff```
+    * Example Response :
+     ````
+     {
+        "count": 2,
+        "next": null,
+        "previous": null,
+        "results": 
+         [
+             {
+                 "id": 1,
+                 "username": "admin",
+                 "first_name": "Admin",
+                 "last_name": "User",
+                 "email": "admin@example.com"
+            },{
+                 "id": 2,
+                 "username": "russel",
+                 "first_name": "Russel",
+                 "last_name": "Mahmud",
+                 "email": "russel@example.com"
+            }
+        ]
+     }
+     ````
+  
+ * **[Create]()** (POST)
     * Requires permission ```create:user```
 
 * #### ``` /api/v1/customers/:id ```
@@ -28,21 +64,21 @@
     * Example Response :
      ```
       {
-        count: 2,
-        next: null,
-        previous: null,
-        results: 
-        [
-            {
-                 id: 1,
-                 name: "iPad",
-                 quantity: 5,
-                 unit_price: "350.00"
+        "count": 2,
+        "next": null,
+        "previous": null,
+        "results": 
+         [
+             {
+                 "id": 1,
+                 "name": "iPad",
+                 "quantity": 5,
+                 "unit_price": 350.00
             },{
-                 id: 1,
-                 name: "iPad",
-                 quantity: 5,
-                 unit_price: "350.00"
+                 "id": 1,
+                 "name": "iPad",
+                 "quantity": 5,
+                 "unit_price": 350.00
             }
         ]
       }
