@@ -2,9 +2,10 @@
 
 #### ``` /api/auth ```
   * **[Login](#login)** (POST)
-    * Requires permission ```collection:group```
+    * Permission ```Public```
+    * Headers
+        * Authorization - "Basic base64-user-pass(user:pass)"
   * **[LogOut](#logout)** (DELETE)
-    * Requires permission ```create:group```
 
 ### [Customer](https://github.com/russelmahmud/ecommerce-example/wiki/Models#customer)
 
