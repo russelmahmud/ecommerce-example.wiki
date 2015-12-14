@@ -19,8 +19,8 @@
          "first_name": "Russel",
          "last_name": "Mahmud",
          "email": "russel@example.com"
-    }
-    ````
+     }
+     ````
     * Permission ```Staff```
     * Example Response :
      ````
@@ -48,13 +48,35 @@
      ````
   
  * **[Create]()** (POST)
-    * Requires permission ```create:user```
+    * Permission ```Public```
+    * Example Response :
+     ````
+     status_code : 201
+     {
+         "id": 9,
+         "username": "russel",
+         "first_name": "Russel",
+         "last_name": "Mahmud",
+         "email": "russel@example.com"
+     }
+     ````
 
 * #### ``` /api/v1/customers/:id ```
   * **[Read]()** (GET)
-    * Requires permission ```read:user```
+    * Permission ```Authenticated User```
+    * Example Response :
+     ````
+     {
+         "id": 9,
+         "username": "russel",
+         "first_name": "Russel",
+         "last_name": "Mahmud",
+         "email": "russel@example.com"
+     }
+     ````
+
   * **[Partial Update]()** (PATCH)
-    * Requires permission ```update:user```
+    * Permission ```Authenticated User```
 
 ### [Product](https://github.com/russelmahmud/ecommerce-example/wiki/Models#product)
 
