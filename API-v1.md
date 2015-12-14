@@ -1,4 +1,4 @@
-### [Auth]()
+### [Auth](#auth)
 
 * #### ``` /api/auth ```
   * **[Collection](https://github.com/newscred/sso/wiki/API-Overview-v1#wiki-collection)** (GET)
