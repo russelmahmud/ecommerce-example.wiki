@@ -162,6 +162,7 @@
     * Fields :
         * product
         * quantity (optional)
+    * Example Request : ```curl -X POST -H "Authorization: Basic dGVzdDE6dGVzdDF0ZXN0MQ==" -H "Content-Type: application/json" -d '{"product":3,"quantity":2}' localhost:8000/api/v1/cart/```
   
   * **[Update](#cart-update)** (PUT)
     * Permission ```Authenticated User```
