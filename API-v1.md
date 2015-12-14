@@ -1,15 +1,15 @@
 ### [Auth](#auth)
 
 #### ``` /api/auth ```
-  * **[Login]()** (POST)
+  * **[Login](#login)** (POST)
     * Requires permission ```collection:group```
-  * **[LogOut]()** (DELETE)
+  * **[LogOut](#logout)** (DELETE)
     * Requires permission ```create:group```
 
 ### [Customer](https://github.com/russelmahmud/ecommerce-example/wiki/Models#customer)
 
 * #### ``` /api/v1/customers ```
-  * **[Collection]()** (GET)
+  * **[Collection](#customer-collection)** (GET)
     * Permission ```Authenticated User```
     * Example Response :
      ````
@@ -47,7 +47,7 @@
      }
      ````
   
- * **[Create]()** (POST)
+ * **[Create](#customer-create)** (POST)
     * Permission ```Public```
     * Example Response :
      ````
@@ -62,7 +62,7 @@
      ````
 
 * #### ``` /api/v1/customers/:id ```
-  * **[Read]()** (GET)
+  * **[Read](#customer-read)** (GET)
     * Permission ```Authenticated User```
     * Example Response :
      ````
@@ -75,13 +75,13 @@
      }
      ````
 
-  * **[Partial Update]()** (PATCH)
+  * **[Partial Update](#customer-update)** (PATCH)
     * Permission ```Authenticated User```
 
 ### [Product](https://github.com/russelmahmud/ecommerce-example/wiki/Models#product)
 
 * #### ``` /api/v1/products ```
-  * **[Collection]()** (GET)
+  * **[Collection](#product-collection)** (GET)
     * Permission ```Public```
     * Example Response :
      ```
@@ -107,7 +107,7 @@
      ```
 
 * #### ``` /api/v1/products/:id ```
-  * **[Read]()** (GET)
+  * **[Read](#product-read)** (GET)
     * Permission ```Public```
     * Example Response :
      ```
@@ -122,11 +122,11 @@
 ### [Cart](https://github.com/russelmahmud/ecommerce-example/wiki/Models#cart)
 
 #### ```/api/v1/cart```
-  * **[Read]()** (GET)
+  * **[Read](#cart-read)** (GET)
     * Requires permission ```collection:accesskey```
-  * **[Add]()** (POST)
+  * **[Add](#cart-add)** (POST)
     * Requires permission ```create:accesskey```
-  * **[Update]()** (PUT)
+  * **[Update](#cart-update)** (PUT)
     * Requires permission ```create:accesskey```
-  * **[Remove]()** (DELETE)
+  * **[Remove](#cart-remove)** (DELETE)
     * Requires permission ```create:accesskey```
