@@ -12,15 +12,23 @@
 * #### ``` /api/v1/customers/ ```
   * **[Collection](#customer-collection)** (GET)
     * Permission ```Authenticated User```
-    * Example Request : ```curl -H "Authorization: Basic dGVzdDE6dGVzdDF0ZXN0MQ==" localhost:8000/api/v1/customers/```
+    * Example Request : ```curl -H "Authorization: Basic cnVzc2VsOmFkbWluYWRtaW4=" localhost:8000/api/v1/customers/```
     * Example Response :
      ````
      {
-         "id": 9,
-         "username": "russel",
-         "first_name": "Russel",
-         "last_name": "Mahmud",
-         "email": "russel@example.com"
+        "count": 1,
+        "next": null,
+        "previous": null,
+        "results": 
+         [
+            {
+                 "id": 2,
+                 "username": "russel",
+                 "first_name": "Russel",
+                 "last_name": "Mahmud",
+                 "email": "russel@example.com"
+            }
+        ]
      }
      ````
     * Permission ```Staff```
